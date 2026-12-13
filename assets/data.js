@@ -1,12 +1,12 @@
 window.MSEMINAR = {
-  generated: "2026-11-11 22:14",
-  today: "2026-11-11",
+  generated: "2026-12-13 16:58",
+  today: "2026-12-13",
   channel: "https://www.youtube.com/@m-seminar_ksu",
   base: "https://www.math.ksu.edu/research/research-centers/m-center",
   counts: {
-    talks: 346,
-    withVideo: 172,
-    videos: 218,
+    talks: 348,
+    withVideo: 173,
+    videos: 220,
     speakers: 190,
     years: [
       2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2015, 2014, 2013, 2012, 2011, 2010,
@@ -219,7 +219,7 @@ window.MSEMINAR = {
     {
       slug: "mirror-symmetry",
       label: "Mirror symmetry",
-      count: 105,
+      count: 106,
     },
     {
       slug: "derived-categories",
@@ -229,7 +229,7 @@ window.MSEMINAR = {
     {
       slug: "enumerative",
       label: "Enumerative geometry",
-      count: 53,
+      count: 55,
     },
     {
       slug: "higgs-coulomb",
@@ -277,14 +277,14 @@ window.MSEMINAR = {
       count: 25,
     },
     {
-      slug: "cluster",
-      label: "Cluster algebras",
+      slug: "cft",
+      label: "CFT / vertex algebras",
       count: 19,
     },
     {
-      slug: "cft",
-      label: "CFT / vertex algebras",
-      count: 18,
+      slug: "cluster",
+      label: "Cluster algebras",
+      count: 19,
     },
     {
       slug: "noncommutative",
@@ -309,6 +309,89 @@ window.MSEMINAR = {
   ],
   talks: [
     {
+      id: "2026-sergey-mozgovoy-integrals-over-hilbert-schemes",
+      year: 2026,
+      season: "Fall",
+      date_text: "December 10, 10:00am (special time)",
+      date_iso: "2026-12-10",
+      speaker: "Sergey Mozgovoy",
+      affiliation: "Trinity College, Dublin",
+      title: "Integrals over Hilbert schemes",
+      abstract:
+        "I will discuss generating functions of certain integrals over Hilbert schemes of smooth projective surfaces. Using the Fock space description of the cohomology of Hilbert schemes, these generating functions can be expressed as $q$-traces of vertex operators. For surfaces with numerically trivial canonical class, Qin's conjecture asserts that the normalized generating functions are quasi-modular. For arbitrary surfaces, Okounkov's conjecture asserts that they are multiple $q$-zeta values. I will report on recent progress on these conjectures. The talk is based on joint work with Killian Hong-Minh (2610.02049) and subsequent work (2611.16768).",
+      tags: ["enumerative", "cft"],
+      extra: ["Zoom link\nMeeting ID: 958 3425 4862"],
+      cancelled: false,
+      upcoming: false,
+      links: [
+        {
+          label: "Notes",
+          url: "https://www.math.ksu.edu/research/research-centers/m-center/Mozgovoy_dec26.pdf",
+          kind: "notes",
+        },
+        {
+          label: "Zoom link",
+          url: "https://ksu.zoom.us/j/95834254862",
+          kind: "zoom",
+        },
+      ],
+      videos: [],
+      sessions: [
+        {
+          start: "2026-12-10T10:00",
+          end: "2026-12-10T11:00",
+          start_utc: "20261210T160000Z",
+          end_utc: "20261210T170000Z",
+          all_day: false,
+          label: "Thu Dec 10 · 10:00am",
+        },
+      ],
+      room: "",
+      source: "https://www.math.ksu.edu/research/research-centers/m-center/seminars.html",
+    },
+    {
+      id: "2026-tony-yue-yu-unfolding-of-f-bundles-convergence-and-semisimpl",
+      year: 2026,
+      season: "Fall",
+      date_text: "December 4, 3:00pm (special day/time)",
+      date_iso: "2026-12-04",
+      speaker: "Tony Yue Yu",
+      affiliation: "Caltech",
+      title:
+        "Unfolding of F-bundles, convergence and semisimplicity of big quantum cohomology of flag varieties, and mirror symmetry",
+      abstract:
+        "We establish an unfolding theorem for equivariant F-bundles (a variant of Frobenius manifolds), generalizing Hertling-Manin's universal unfolding of meromorphic connections. As an application, we obtain the mirror symmetry theorem for the big quantum cohomology of flag varieties, from the recent works on the small quantum cohomology mirror symmetry, via the equivariant unfolding theorem. Then we prove the folklore conjecture that the big quantum cohomology of a flag variety G/P of general Lie type is convergent near the large-radius limit and is generically semisimple. The convergence relies on a slightly modified version of Iritani's reconstruction theorem, together with Cauchy's formula that avoids directly taking the non-equivariant limit at the origin. Generic semisimplicity follows from a surprising application of the big quantum D-module mirror symmetry for G/P. Moreover, we prove the regularity conjecture on the big quantum cohomology of G/P formulated by Perrin and Smirnov, which implies generic semisimplicity. See arXiv:2505.09950 and arXiv:2610.28418.",
+      tags: ["mirror-symmetry", "enumerative"],
+      extra: ["Zoom link\nMeeting ID: 958 3425 4862"],
+      cancelled: false,
+      upcoming: false,
+      links: [
+        {
+          label: "Notes",
+          url: "https://www.math.ksu.edu/research/research-centers/m-center/Tony_Yue_YU_dec26.pdf",
+          kind: "notes",
+        },
+        {
+          label: "Zoom link",
+          url: "https://ksu.zoom.us/j/95834254862",
+          kind: "zoom",
+        },
+      ],
+      videos: [],
+      sessions: [
+        {
+          start: "2026-12-04T15:00",
+          end: "2026-12-04T16:00",
+          start_utc: "20261204T210000Z",
+          end_utc: "20261204T220000Z",
+          all_day: false,
+          label: "Fri Dec 4 · 3:00pm",
+        },
+      ],
+      room: "",
+      source: "https://www.math.ksu.edu/research/research-centers/m-center/seminars.html",
+    },
+    {
       id: "2026-ben-webster-the-geometry-of-coulomb-branches",
       year: 2026,
       season: "Fall",
@@ -327,15 +410,46 @@ window.MSEMINAR = {
         "Zoom link\nMeeting ID: 958 3425 4862",
       ],
       cancelled: false,
-      upcoming: true,
+      upcoming: false,
       links: [
+        {
+          label: "Lec 1",
+          url: "https://www.math.ksu.edu/research/research-centers/m-center/webster_nov26_1.pdf",
+          kind: "notes",
+        },
+        {
+          label: "Lec 2",
+          url: "https://www.math.ksu.edu/research/research-centers/m-center/webster_nov26_2.pdf",
+          kind: "notes",
+        },
         {
           label: "Zoom link",
           url: "https://ksu.zoom.us/j/95834254862",
           kind: "zoom",
         },
       ],
-      videos: [],
+      videos: [
+        {
+          id: "PAO6tTFqrVs",
+          title: "Ben Webster - The geometry of Coulomb branches (Lec 1)",
+          part: 1,
+          duration: 4691,
+          views: 342,
+          embed: "https://www.youtube.com/embed/PAO6tTFqrVs",
+          thumb: "https://i.ytimg.com/vi/PAO6tTFqrVs/hqdefault.jpg",
+          url: "https://www.youtube.com/watch?v=PAO6tTFqrVs",
+        },
+        {
+          id: "7K7pizKoylc",
+          title: "Ben Webster - The geometry of Coulomb branches (2 of 2)",
+          part: 2,
+          duration: 4654,
+          views: 135,
+          embed: "https://www.youtube.com/embed/7K7pizKoylc",
+          thumb: "https://i.ytimg.com/vi/7K7pizKoylc/hqdefault.jpg",
+          url: "https://www.youtube.com/watch?v=7K7pizKoylc",
+        },
+      ],
       sessions: [
         {
           start: "2026-11-18T14:30",

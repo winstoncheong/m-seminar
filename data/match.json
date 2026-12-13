@@ -1,7 +1,26 @@
 [
   {
-    "id": "2026-ben-webster-the-geometry-of-coulomb-branches",
+    "id": "2026-sergey-mozgovoy-integrals-over-hilbert-schemes",
     "videos": []
+  },
+  {
+    "id": "2026-tony-yue-yu-unfolding-of-f-bundles-convergence-and-semisimpl",
+    "videos": []
+  },
+  {
+    "id": "2026-ben-webster-the-geometry-of-coulomb-branches",
+    "videos": [
+      {
+        "id": "PAO6tTFqrVs",
+        "part": 1,
+        "title": "Ben Webster - The geometry of Coulomb branches (Lec 1)"
+      },
+      {
+        "id": "7K7pizKoylc",
+        "part": 2,
+        "title": "Ben Webster - The geometry of Coulomb branches (2 of 2)"
+      }
+    ]
   },
   {
     "id": "2026-lucien-hennecart-a-failed-attempt-at-the-deligne-simpson-pro",
