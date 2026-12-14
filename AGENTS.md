@@ -17,7 +17,7 @@ and has already cost one agent a lost edit.
 | `assets/style.css` | source — the entire design, light + dark from one token set | yes |
 | `assets/favicon.svg` | source — header monogram in icon form | yes |
 | `assets/app.js` | source — render, search, filters, video | yes |
-| `data/*.json` | source — scraped, then partially reviewed by a human | yes, see `README.md` |
+| `data/*.json` | source — maintained by a scheduled agent from scraped sources | yes, see `README.md` |
 | `index.html` | **generated** from the `HTML` string in `scripts/build.py` | **no** |
 | `assets/data.js` | **generated** from `data/*.json` as `window.MSEMINAR` | **no** |
 

@@ -1,6 +1,6 @@
 window.MSEMINAR = {
-  generated: "2026-12-13 16:58",
-  today: "2026-12-13",
+  generated: "2026-12-14 06:41",
+  today: "2026-12-14",
   channel: "https://www.youtube.com/@m-seminar_ksu",
   base: "https://www.math.ksu.edu/research/research-centers/m-center",
   counts: {
