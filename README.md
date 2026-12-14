@@ -9,12 +9,9 @@ affiliation, abstract, slides/notes links, and the matching YouTube recording.
 > [official page](https://www.math.ksu.edu/research/research-centers/m-center/seminars.html)
 > is the source of truth.
 
-The data is **scraped from the sources below and then partially reviewed by a
-human**: an agent reads those pages and standardizes them into `data/`, and a
-person then checks the result. Review is partial, not exhaustive — the K-State
-pages have changed markup several times since 2007, so expect the odd wrong
-date or mangled title. The "Last built" line in the site footer says how stale
-the archive may be.
+The site is **updated weekly by a scheduled agent**, which reads the sources
+below and standardizes them into `data/`. The "Last built" line in the site
+footer shows when the archive was last rebuilt.
 
 - Official page: <https://www.math.ksu.edu/research/research-centers/m-center/seminars.html>
 - Past seasons: <https://www.math.ksu.edu/research/research-centers/m-center/past_seminars/>
@@ -86,8 +83,8 @@ One object per talk, newest first:
 
 Two conventions worth knowing:
 
-- Endowed lectures name the lecture, not the speaker (e.g. `William J. Spencer
-  Lecture`): put that in `extra` and the real speaker in `speaker`.
+- Endowed lectures name the lecture, not the speaker (e.g. the Spencer
+  Lecture): put that in `extra` and the real speaker in `speaker`.
 - `build.py` derives the "Add to calendar" events from the time in `date_text`
   and the `(Nov 9) at 10:00am` lines in `extra`, so keep those as printed on
   the source page.
